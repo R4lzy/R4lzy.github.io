@@ -132,7 +132,7 @@ h2.title{font-family:var(--font-mono);font-size:clamp(1.6rem,3.4vw,2.3rem);font-
 .cap-list li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#cfcfcf}
 
 /* ---------- projects ---------- */
-.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
 @media(max-width:640px){.proj-grid{grid-template-columns:1fr}}
 .proj{position:relative;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--card);text-decoration:none;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s;transform-style:preserve-3d;will-change:transform}
 .proj:hover{border-color:var(--border2)}
@@ -300,6 +300,16 @@ footer{border-top:1px solid var(--border);padding:28px 0 110px;color:var(--muted
           <p>small scripts and notes i throw up publicly from time to time.</p>
           <div class="proj-tags"><span>lua</span><span>public</span></div>
           <div class="proj-cta"><span>view scripts</span><span class="arr">↗</span></div>
+        </div>
+      </a>
+      <a class="proj spot tilt rv" data-d="3" href="https://github.com/R4lzy/R4L-MULTI-INSTANCE" target="_blank" rel="noopener noreferrer">
+        <div class="proj-img dark"><img src="assets/media/r4l-multi-instance.png" alt="R4L Multi Instance" loading="lazy"></div>
+        <div class="glare"></div>
+        <div class="proj-body">
+          <h3>R4L Multi Instance</h3>
+          <p>free local roblox multi-instance manager for windows. save your accounts once, then run them side by side, each signed in as itself.</p>
+          <div class="proj-tags"><span>desktop</span><span>roblox</span><span>c#</span><span>open source</span></div>
+          <div class="proj-cta"><span>view on github</span><span class="arr">↗</span></div>
         </div>
       </a>
     </div>
